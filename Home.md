@@ -2,7 +2,7 @@
 
 ### Documentation Chapters
 
-* [Getting Started](https://github.com/vikramezhil/DroidSpeech/wiki/1.-Getting-Started)
+* [Getting Started](https://github.com/vikramezhil/DroidFloatingSearchView/wiki/1.-Getting-Started)
 
 * [Permissions](https://github.com/vikramezhil/DroidSpeech/wiki/2.-Permissions)
 
