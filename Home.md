@@ -4,10 +4,6 @@
 
 * [Getting Started](https://github.com/vikramezhil/DroidFloatingSearchView/wiki/1.-Getting-Started)
 
-* [Permissions](https://github.com/vikramezhil/DroidSpeech/wiki/2.-Permissions)
-
-* [Recognition Progress View](https://github.com/vikramezhil/DroidSpeech/wiki/3.-Recognition-Progress-View)
-
 * [Example](https://github.com/vikramezhil/DroidSpeech/wiki/4.-Example)
 
 * [JavaDoc](https://jitpack.io/com/github/vikramezhil/DroidSpeech/v2.0.1/javadoc/)
