@@ -4,6 +4,8 @@
 
 * [Getting Started](https://github.com/vikramezhil/DroidFloatingSearchView/wiki/1.-Getting-Started)
 
-* [Example](https://github.com/vikramezhil/DroidSpeech/wiki/4.-Example)
+* [Customizations](https://github.com/vikramezhil/DroidFloatingSearchView/wiki/2.-Customizations)
 
-* [JavaDoc](https://jitpack.io/com/github/vikramezhil/DroidSpeech/v2.0.1/javadoc/)
+* [Example](https://github.com/vikramezhil/DroidFloatingSearchView/wiki/3.-Example)
+
+* [JavaDoc](https://jitpack.io/com/github/vikramezhil/DroidFloatingSearchView/v1.0.0/javadoc/)
