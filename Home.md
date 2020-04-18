@@ -8,4 +8,4 @@
 
 * [Example](https://github.com/vikramezhil/DroidFloatingSearchView/wiki/3.-Example)
 
-* [JavaDoc](https://jitpack.io/com/github/vikramezhil/DroidFloatingSearchView/v1.0.0/javadoc/)
+* [JavaDoc](https://javadoc.jitpack.io/com/github/vikramezhil/DroidFloatingSearchView/v2.0.1/javadoc/)
